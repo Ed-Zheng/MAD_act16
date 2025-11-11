@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "740063025157",
+    "project_id": "madact16",
+    "storage_bucket": "madact16.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:740063025157:android:0937af300f56ccecd5a46c",
+        "android_client_info": {
+          "package_name": "com.example.act16"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkrwXSzQA-9HBRue7A-8LOyflyabymHuQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
