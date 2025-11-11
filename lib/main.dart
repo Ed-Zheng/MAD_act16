@@ -3,6 +3,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'firebase_options.dart';
+import 'profile.dart';
 
 
 void main() async {
@@ -178,7 +179,7 @@ class _EmailPasswordFormState extends State<EmailPasswordForm> {
 
   void _signInWithEmailAndPassword() async {
     try {
-      await widget.auth.signInWithEmailAndPassword(
+      final userCredential = await widget.auth.signInWithEmailAndPassword(
         email: _emailController.text,
         password: _passwordController.text,
       );
@@ -187,6 +188,12 @@ class _EmailPasswordFormState extends State<EmailPasswordForm> {
         _userEmail = _emailController.text;
         _initialState = false;
       });
+      Navigator.push(
+        context,
+        MaterialPageRoute(
+          builder: (context) => ProfileScreen(user: userCredential.user!),
+        ),
+      );
     } catch (e) {
       setState(() {
         _success = false;
